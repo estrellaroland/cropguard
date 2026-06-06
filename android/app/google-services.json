@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "805302931992",
+    "firebase_url": "https://cropguard-iot-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "cropguard-iot",
+    "storage_bucket": "cropguard-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805302931992:android:b2159fb2a89c205489696d",
+        "android_client_info": {
+          "package_name": "com.example.cropguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsNfESNc3-XXqxOupj_zNTcCZJBhlfbms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
